@@ -8,6 +8,14 @@ export default defineNuxtConfig({
     '@nuxt/fonts',
     '@nuxt/icon',
     '@nuxt/image',
-    '@nuxtjs/tailwindcss'
-  ]
+    '@nuxtjs/tailwindcss',
+    '~~/modules/nuxt-ui/index',
+  ],
+
+  tailwindcss: {
+    exposeConfig: true,
+    config: {
+      darkMode: 'class' as const
+    },
+  }
 })
